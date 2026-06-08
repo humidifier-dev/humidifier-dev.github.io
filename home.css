@@ -1,0 +1,523 @@
+:root[data-theme="dark"] {
+    --color-header-footer-bg: #000000;
+    --color-top-container-text: #f2f2f2;
+    --color-bg: #0f0f0f;
+    --color-bg-sec: #080706;
+    --color-important-element: #00aa2a;
+    --color-text-paragraph: #f2f2f2;
+    --color-footer-icon: #ffffff;
+    --color-footer-icon-hover: #aaaaaa;
+    --color-sidebar-navigation-entry: #919191;
+    --color-sidebar-navigation-entry-hover: #f2f2f2;
+    --color-sub-content-toggle: #00aa2a;
+    --color-sub-content-toggle-active: #00882a;
+    --color-hyper-link-text: #ff0000;
+    --color-hyper-link-text-hover: #00ff00;
+}
+
+/*
+* This is how we can override styles based on attributes
+*  we can easily add them via js script 
+*/
+:root[data-theme="light"] {
+    --color-header-footer-bg: #b1c9ef;
+    --color-top-container-text: #f2f2f2;
+    --color-bg: #d5deef;
+    --color-bg-sec: #f0f3fa;
+    --color-important-element: #395886;
+    --color-text-paragraph: #0f0f0f;
+    --color-footer-icon: #000000;
+    --color-footer-icon-hover: #555555;
+    --color-sidebar-navigation-entry: #628ecb;
+    --color-sidebar-navigation-entry-hover: #8aaee0;
+    --color-sub-content-toggle: #052659;
+    --color-sub-content-toggle-active: #021024;
+    --color-hyper-link-text: #ff0000;
+    --color-hyper-link-text-hover: #00ff00;
+}
+
+:root[data-theme="wood-light"] {
+    --color-header-footer-bg: #faf9f6;
+    --color-top-container-text: #f2f2f2;
+    --color-bg: #e6dac8;
+    --color-bg-sec: #f4f1ea;
+    --color-important-element: #a48d78;
+    --color-text-paragraph: #0f0f0f;
+    --color-footer-icon: #000000;
+    --color-footer-icon-hover: #555555;
+    --color-sidebar-navigation-entry: #deb6b5;
+    --color-sidebar-navigation-entry-hover: #000000;
+    --color-sub-content-toggle: #fb6f92;
+    --color-sub-content-toggle-active: #fb5e92;
+    --color-hyper-link-text: #ff0000;
+    --color-hyper-link-text-hover: #00ff00;
+}
+
+:root[data-theme="pink-light"] {
+    --color-header-footer-bg: #ffe5ec;
+    --color-top-container-text: #f2f2f2;
+    --color-bg: #ffc2d1;
+    --color-bg-sec: #ffb3c6;
+    --color-important-element: #fb6f92;
+    --color-text-paragraph: #0f0f0f;
+    --color-footer-icon: #000000;
+    --color-footer-icon-hover: #555555;
+    --color-sidebar-navigation-entry: #0f0f0f;
+    --color-sidebar-navigation-entry-hover: #f2f2f2;
+    --color-sub-content-toggle: #fb6f92;
+    --color-sub-content-toggle-active: #fb5e92;
+    --color-hyper-link-text: #ff0000;
+    --color-hyper-link-text-hover: #00ff00;
+}
+
+/* This affects all places that use following tags */
+nav {
+    display: block;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: var(--color-important-element);
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0px;
+}
+
+.body-loading {
+    visibility: hidden;
+}
+
+.nav-outer {
+    padding: 0.75rem;
+}
+
+.nav-inner {
+    display: flex;
+    flex-grow: 1;
+    align-items: center;
+    max-width: 1600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.nav-inner-menu {
+    display: none;
+    visibility: hidden;
+    flex-direction: column;
+}
+
+.nav-right-part {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--color-important-element);
+    flex-grow: 1;
+    justify-content: flex-end;
+}
+
+.nav-element,
+.nav-element-inner-menu {
+    color: var(--color-important-element);
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 8px;
+    image-rendering: pixelated;
+}
+
+.nav-element:hover,
+.nav-element-inner-menu:hover {
+    background-color: var(--color-bg);
+}
+
+.theme-toggle, .footer-link-btn {
+    margin: 0px;
+    padding: 0px;
+    background-color: transparent;
+    border: none;
+    width: 32px;
+    height: 32px;
+}
+
+.nav-inner-toggle {
+    margin: 0px;
+    padding: 0px;
+    background-color: transparent;
+    border: none;
+    width: 32px;
+    height: 32px;
+    display: none;
+    visibility: hidden;
+}
+
+.hidden {
+    visibility: hidden;
+    display: none;
+}
+
+.term-container {
+    max-width: 1600px;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 0;
+    padding: 1em;
+}
+
+.main-top-container {
+    padding-bottom: 10rem;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: var(--color-important-element);
+    background-image: url("unreal-grid-lossless.webp");
+}
+
+.info-container {
+    background-color: var(--color-bg);
+}
+
+.info-container-alt {
+    background-color: var(--color-bg-sec);
+}
+
+.info-block {
+    display: flex;
+    padding: 80px;
+    gap: 50px;
+    max-width: 1600px;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: center;
+}
+
+.info-block-right {
+    max-width: 560px;
+    flex: 1;
+}
+
+.hyper-link {
+    color: var(--color-sidebar-navigation-entry);
+}
+
+.hyper-link:hover {
+    color: var(--color-sidebar-navigation-entry-hover);
+}
+
+@media (max-width: 1000px) {
+    .info-block {
+        flex-direction: column;
+        align-items: center;
+        padding: 40px;
+    }
+}
+
+.round-image-box {
+    border-radius: 1rem;
+    height: auto;
+    max-width: 100%;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    font-size: large;
+    background: var(--color-header-footer-bg);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    font-size: medium;
+}
+
+footer {
+    font-size: small;
+}
+
+/* This affects all places that use following classes. Class is .AnyName */
+.right {
+    text-align: right;
+}
+
+.horizontalBox {
+    justify-content: center;
+    display: flex;
+    gap: 30px;
+}
+
+.horizontalBoxElement {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.blueTheme {
+    background-color: blue;
+}
+
+.redTheme {
+    background-color: red;
+}
+
+.main-body {
+    background-color: var(--color-bg);
+}
+
+.title-label {
+    font-size: 3rem;
+    color: var(--color-important-element);
+    margin: 0px;
+}
+
+.title-sub-label {
+    font-size: 2rem;
+    color: var(--color-important-element);
+    margin: 0px;
+}
+
+.top-container-info-text {
+    font-size: 1.25rem;
+    color: var(--color-top-container-text);
+    margin-top: 10px;
+}
+
+.paragraph-text {
+    font-size: 1.25rem;
+    color: var(--color-text-paragraph);
+    margin-top: 10px;
+}
+
+.sidebar-sticky {
+    overflow-y: auto;
+    overflow-x: hidden;
+    flex-shrink: 0;
+    top: 4rem;
+    position: sticky;
+    align-self: flex-start;
+    max-height: calc(100vh - 3.2rem);
+}
+
+.sidebar-navigation {
+    display: block;
+    border-top-style: none;
+    border-bottom-style: solid;
+    border-left-style: solid;
+    border-right-style: solid;
+    border-width: 1px;
+    padding: 0px;
+    border-radius: 8px;
+    border-color: var(--color-important-element);
+}
+
+.sidebar-navigation-menu {
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+    list-style: none;
+}
+
+.sidebar-navigation-menu-entry {
+    min-width: 200px;
+    display: block;
+    padding: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-style: solid;
+    border-left-style: none;
+    border-right-style: none;
+    border-bottom: none;
+    border-width: 1px;
+    border-radius: 8px;
+    border-color: var(--color-important-element);
+    text-decoration: none;
+    color: var(--color-sidebar-navigation-entry);
+}
+
+.sidebar-navigation-menu-entry:hover {
+    color: var(--color-sidebar-navigation-entry-hover);
+}
+
+.flex-style {
+    display: flex;
+}
+
+
+.content-container {
+    display: flex;
+    max-width: 1600px;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 0;
+    padding: 1em;
+    flex-grow: 1;
+    background-color: var(--color-bg-sec);
+}
+
+@media (min-width: 769px) {
+    .nav-open {
+        display: none;
+        visibility: hidden;
+    }
+}
+
+@media (max-width: 768px) {
+    .flex-style {
+        flex-direction: column;
+    }
+
+    .content-container {
+        flex-direction: column;
+        margin-left: 0px;
+        margin-right: 0px;
+    }
+
+    .sidebar-sticky {
+        position: static;
+        align-self: auto;
+        padding-right: 0px;
+        padding-bottom: 1rem;
+    }
+
+    header {
+        position: static;
+    }
+
+    .nav-element {
+        visibility: hidden;
+        display: none;
+    }
+
+    .nav-inner-toggle {
+        visibility: visible;
+        display: block;
+    }
+
+    .nav-open {
+        display: flex;
+        visibility: visible;
+    }
+}
+
+.content-sections-container {
+    flex-grow: 1;
+}
+
+.content-section {
+    margin: 1rem;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 5rem;
+    scroll-margin-top: 3.5rem;
+}
+
+.content-section-sub-section {
+    padding: 1rem;
+    background-color: var(--color-bg);
+}
+
+.content-section-text {
+    max-width: 1000px;
+    margin-right: auto;
+}
+
+.content-img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    margin-bottom: 1rem;
+}
+
+.content-img-large {
+    max-width: 1000px;
+}
+
+.content-img-medium {
+    max-width: 500px;
+}
+
+.content-img-small {
+    max-width: 250px;
+}
+
+/* This affects all places that use following Ids. Class is .AnyName */
+#exampleId {
+    color: red;
+}
+
+@media (max-width: 768px) {
+    .nav-right-part {
+        flex-wrap: wrap;
+        padding: 0px;
+    }
+}
+
+
+/* work experience styles */
+
+footer {
+    display: flex;
+    background-color: var(--color-header-footer-bg);
+    justify-content: center;
+}
+
+.footerContainer {
+    display: flex;
+    flex-direction: column;
+}
+
+.footerLinks {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
+    gap: 15px;
+}
+
+.footer-link-icon {
+    margin: 0px;
+    padding: 0px;
+    background-color: transparent;
+    border: none;
+    width: 32px;
+    height: 32px;
+    fill: var(--color-footer-icon);
+}
+
+.footer-link-icon:hover {
+    fill: var(--color-footer-icon-hover);
+}
+
+.footer-paragraph {
+    color: var(--color-text-paragraph);
+    font-size: 1rem;
+    margin-bottom: 2rem;
+}
+
+.collapsible {
+    background-color: var(--color-sub-content-toggle);
+    border-radius: 8px;
+    color: var(--color-top-container-text);
+    cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    outline: none;
+    font-size: 15px;
+}
+
+.collapsible:hover {
+    background-color: var(--color-sub-content-toggle-active);
+}
+
+.collapsible-active {
+    background-color: var(--color-sub-content-toggle);
+}
+
+.collapsible-container {
+    display: flex;
+}

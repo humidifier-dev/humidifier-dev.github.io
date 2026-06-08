@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<head>
+    <script src="js/components.js" type="module"></script>
+    <script src="js/projects.js" type="module"></script>
+    <link rel="stylesheet" href="home.css">
+    <link rel="icon" href="/favicon.ico">
+    <meta charset="UTF-8">
+    <title>home</title>
+</head>
+
+<!-- body-loading hides the whole page so js code can do all initial setup, this avoid size glitches -->
+
+<body class="main-body body-loading">
+    <header id="header">
+    </header>
+
+    <main>
+        <div id="main-top-container" class="main-top-container">
+        </div>
+
+        <div class="flex-style">
+            <div class="content-container">
+                <aside class="sidebar-sticky">
+                    <nav class="sidebar-navigation">
+                        <ul class="sidebar-navigation-menu">
+                            <li id="sidebar-navigation-list">
+                                <a class="sidebar-navigation-menu-entry" href="#game-engine">Solar Engine</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </aside>
+
+                <div id="content-sections-container" class="content-sections-container">
+                    <section id="game-engine" class="content-section">
+                        <h1 class="title-label">Solar Engine</h1>
+                        <img class="content-img content-img-large" src="res/Solar01.png">
+                        <div class="content-section-text">
+                            <p class="paragraph-text">
+                                Solar Engine is my own game engine. It was created while I was learning OpenGL.
+                                It has a nice editor GUI, which I built using Dear ImGui.
+                                Solar Engine includes dedicated examples for different rendering techniques.
+                            </p>
+                        </div>
+                        <button id="solar-engine-sub-content-toggle" type="button"
+                            class="collapsible collapsible-active">
+                            <div class="collapsible-container">
+                                <p style="flex-grow: 1; margin: 0px;">
+                                    Projects made with Solar
+                                </p>
+                                <div id="solar-engine-sub-content-toggle-indicator" style="align-self: center;">
+                                    -
+                                </div>
+                            </div>
+
+                        </button>
+                        <div class="content-section-sub-section" style="display: block;">
+                            <h2 class="title-sub-label">3D Meshes Rendering</h2>
+                            <img class="content-img content-img-large" src="res/Solar02.png">
+                            <div class="content-section-text">
+                                <p class="paragraph-text">
+                                    Solar can render different 3D models. I've used my own .obj file parser and the
+                                    Assimp library for importing various 3D file formats.
+                                </p>
+                            </div>
+                            <h2 class="title-sub-label">2D Batch Rendering</h2>
+                            <img class="content-img content-img-large" src="res/Solar03.png">
+                            <div class="content-section-text">
+                                <p class="paragraph-text">
+                                    This example shows how Solar renders the entire "Space Invaders" game scene in a
+                                    single draw call using batch rendering.
+                                </p>
+                            </div>
+                            <img class="content-img content-img-large" src="res/Solar07.png">
+                            <div class="content-section-text">
+                                <p class="paragraph-text">
+                                    This is my implementation of Terraria-style world generation.
+                                    Batch rendering also allows us to render huge worlds. Each pixel in the previous
+                                    image represents a game tile that can be rendered on the screen.
+                                    We associate each pixel color with a game tile ID, so the size of the game world is
+                                    literally determined by the size of the generated image.
+                                </p>
+                            </div>
+                            <div>
+                                <img class="content-img content-img-large" src="res/Solar08.png">
+                            </div>
+                            <div class="content-section-text">
+                                <p class="paragraph-text">
+                                    Here you can see how the game interprets each texture pixel as a separate tile and
+                                    then renders it on the screen.
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer id="footer">
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,86 @@
+[
+    {
+        "id": "mkm",
+        "title": "Mortal Kombat Mobile",
+        "info": "I work as a C++ software developer on Mortal Kombat Mobile. I've worked in multiple areas of the game. Due to our strong team composition, we have time to improve our codebase, which allows us to deliver better content to our users with each update. I've learned a lot about Unreal Engine on this project. You can see some of my contributions below.",
+        "imgPath": "MKM.png",
+        "linksTitle": "Responsibilities:",
+        "links": [
+            {
+                "title": "Implementing game related logic including game utilities, so the game can be easily debugged"
+            },
+            {
+                "title": "Preparing solutions for new character or character’s gears each update cycle"
+            },
+            {
+                "title": "Participating in massive gameplay refactoring, including buff systems, characters communication, materials, etc."
+            },
+            {
+                "title": "Optimization on C++ and BP sides, so technical artists can use all gameplay systems correctly and efficiently"
+            },
+            {
+                "title": "Working with UMG as a part of the UI team. Implementing and improving different UI components for dynamic display"
+            },
+            {
+                "title": "Creating custom editor tools using Slate for GD, QA, and tech design teams, including better visualization for cheats, input system and full character info debug window"
+            },
+            {
+                "title": "Improving client-server communication in the game to optimize the game."
+            },
+            {
+                "title": "Working with unreal engine reflection to improve QA workflow"
+            },
+            {
+                "title": "Modification of ureal engine source code to better fit the project’s needs"
+            },
+            {
+                "title": "Creating a new material system so artist can blend different materials correctly during runtime of the game, which greatly improved visual quality of the project"
+            }
+        ]
+    },
+    {
+        "id": "fifa",
+        "title": "FIFA 23",
+        "info": "I also worked as a C++ software developer on FIFA 23. This was my first AAA title, which was very exciting for me! FIFA 23 is part of a relatively long-running franchise, which means it has a huge codebase. While working on this project, I acquired a very important skill: how to navigate, understand, and integrate solutions into a large existing codebase.",
+        "imgPath": "fifa.webp",
+        "linksTitle": "Responsibilities:",
+        "links": [
+            {
+                "title": "Maintaining and improving code base (C++, EASTL)"
+            },
+            {
+                "title": "Working with UI menus for FIFA carer mode, such as team composition, players drills, match result stats, etc."
+            },
+            {
+                "title": "Creating UI elements with components based on XML and Flash platforms."
+            },
+            {
+                "title": "Extending in game tools with C#"
+            }
+        ]
+    },
+    {
+        "id": "merge-tale",
+        "title": "Merge Tale",
+        "info": "Merge Tale is a merge 3 game. It was my first professional project, sadly this project was canceled latter. I worked there as a Junior C# Unity Developer. It gave me a huge boost in my professional career. I also learned how production works. I worked as a generalist and contributed to gameplay, UI, and tools for game designers.",
+        "imgPath": "merge-tale.jpg",
+        "linksTitle": "Responsibilities:",
+        "links": [
+            {
+                "title": "Maintaining and creating new gameplay elements."
+            },
+            {
+                "title": "Implementing in game tutorial story for new players"
+            },
+            {
+                "title": "Integrating new UI elemnets for gameplay objects"
+            },
+            {
+                "title": "Implement custom systems such as, Json parser, csv parser for game designers"
+            },
+            {
+                "title": "Implement custom systems such as, Json parser, csv parser"
+            }
+        ]
+    }
+]

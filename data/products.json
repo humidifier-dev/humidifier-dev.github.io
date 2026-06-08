@@ -1,0 +1,49 @@
+[
+    {
+        "id": "radar-chart",
+        "title": "Radar Chart UE Plugin",
+        "info": "Radar Chart widget for you game that has very intuitive support. With this plugin you will be able to display all stats info in your game in a nice user friendly way",
+        "imgPath": "radar-chart-fab.jpg",
+        "links": [
+            {
+                "title": "Fab Link",
+                "url": "https://www.fab.com/listings/e800e13b-1f51-4382-9048-59f36148373b"
+            },
+            {
+                "title": "Youtube Showcase",
+                "url": "https://www.youtube.com/watch?v=jj9Ynd12Gpo"
+            }
+        ]
+    },
+    {
+        "id": "shortcuts-viewer",
+        "title": "Shortcuts Viewer UE Plugin",
+        "info": "A simple plugin that lets you find all keyboard shortcuts associated with a specific key combination. I created this plugin because I wanted to bind a key combination to an Editor Action, but nothing happened when I pressed it. It turned out that the key combination was already in use! Normally, you’d have to search for conflicts manually — but with this plugin, you can see all shortcut conflicts in one window, without ever leaving the Editor Preferences.",
+        "imgPath": "shortcuts-viewer-fab.jpg",
+        "links": [
+            {
+                "title": "Fab Link",
+                "url": "https://www.fab.com/listings/4d9194a1-79ab-451b-a78f-b99cd46f358b"
+            }
+        ]
+    },
+    {
+        "id": "chick-with-stick",
+        "title": "Chick With Stick",
+        "info": "Chick With Stick is a mobile game currently in closed testing on Google Store.",
+        "imgPath": "chick-with-stick.jpg",
+        "imgStyleClass": "content-img-small"
+    },
+    {
+        "id": "grid-inventory",
+        "title": "Grid Inventory UE Plugin",
+        "info": "A simple to use yet advanced  grid inventory system, inspired by games like Escape from Tarkov. This plugin lets you create fully customizable inventory layouts to your project.",
+        "imgPath": "grid-inventory-fab.jpg",
+        "links": [
+            {
+                "title": "Fab Link",
+                "url": "https://www.fab.com/listings/ad3efb75-5205-4722-9ea4-8783495fa600"
+            }
+        ]
+    }
+]

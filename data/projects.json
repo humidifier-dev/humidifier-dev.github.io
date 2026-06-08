@@ -1,0 +1,50 @@
+[
+    {
+        "id": "animatino-engine",
+        "title": "Animation Engine",
+        "info": "Animation Engine is an animation engine written in C using Raylib. This project combines my curiosity about Raylib with my desire to create higher-quality videos for my channel. It was inspired by the Manim and Motion Canvas tools. Since my favorite languages are C and C++, I decided to build my own animation engine for video production. The engine features hot reloading, allowing for a highly iterative workflow despite being written in a compiled language. It also lets you pause an animation at any point and use keyboard shortcuts to precisely step through it frame by frame, providing complete control over the animation process.",
+        "imgPath": "anim-engine.png"
+    },
+    {
+        "id": "poker-tracker",
+        "title": "Poker Tracker",
+        "info": "Poker Tracker is graphical application for replaying and analyzing poker games. It parses hand history file from polular poker rooms, at the of writing this post, it parses PokerKing and GGPoker files. You can inspect all hands from this file and then you can replay it and all info will be displyayed on a viewort. Techincal info about this project. It's a C++ application with dll hot realoding feature, for GUI I've used dear Imgui, for hands parsing I've used regular expressions. Drawing application scene is done in ECS approach. As a result I've made a very responsibe application with 2k+ FPS on my PC",
+        "imgPath": "res/poker-tracker.png"
+    },
+    {
+        "id": "defend-earth",
+        "title": "Defend The Earth",
+        "info": "Defend The Earth is a complete game development tutorial series created for my YouTube channel. The series follows the entire development process from project setup to the final packaged build. Throughout the project, I demonstrate a wide range of game development techniques, including project organization, asset integration, gameplay programming, debugging tools, material creation, UI development, localization, and other essential production workflows. The goal of the series is to provide practical insights into how a complete game can be developed from start to finish using Unreal Engine 5",
+        "imgPath": "defend-earth.webp",
+        "links": [
+            {
+                "title": "Youtube",
+                "url": "https://youtu.be/cXhSBkw1yRw?si=XNiBIxPDijb7PIYG"
+            }
+        ]
+    },
+    {
+        "id": "the-interview",
+        "title": "The Interview",
+        "info": "Small game jam game developed for the Sperasoft Poland Game Jam 2023. The theme of game jam was soft-skils so this game puts you in a stressed situation where you have to make good decisions fast.",
+        "imgPath": "the-interview.png",
+        "imgStyleClass": "content-img-medium",
+        "links": [
+            {
+                "title": "Game",
+                "url": "https://juan73908.itch.io/the-interview"
+            }
+        ]
+    },
+    {
+        "id": "miscellaneous",
+        "title": "Miscellaneous",
+        "info": "Collection of miscellaneous small projects",
+        "sectionHtml": "miscellaneous-projects.html"
+    },
+    {
+        "id": "this-website",
+        "title": "This Website",
+        "info": "Even though I'm a game developer, I sometimes like to explore different areas of programming and see what technologies exist there. I also wanted to have a single place for all the things I've worked on, so they wouldn't just sit gathering dust on my SSD. It was also a perfect opportunity to learn some web technologies. For this website, I used only HTML, CSS, and JavaScript. No frameworks were involved. I wanted to learn the basics of how the web works. I think I did a pretty good job. I used JavaScript to handle button clicks and to generate HTML elements from JSON files. As a result, I have a fairly flexible website without duplicating HTML code.I can simply change the appearance of a template, and the changes are automatically applied everywhere it's used. The same goes for the header and footer. Each page uses a script that includes these common elements, so I don't have to update them on every page. I've also used a responsive layout, so this website looks good on mobile devices as well!"
+    }
+]
